@@ -1,3 +1,70 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-image",
+      "description": "A person working out in a modern gym",
+      "imageUrl": "https://images.unsplash.com/photo-1606889464198-fcb18894cf50?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxneW0lMjB3b3Jrb3V0fGVufDB8fHx8MTc2MTg4NTY1NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "gym workout"
+    },
+    {
+      "id": "user-avatar-1",
+      "description": "Avatar for a user",
+      "imageUrl": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjE4ODIwMzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "user-avatar-2",
+      "description": "Avatar for another user",
+      "imageUrl": "https://images.unsplash.com/photo-1521119989659-a83eee488004?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjE4ODIwMzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "user-avatar-3",
+      "description": "Avatar for a third user",
+      "imageUrl": "https://images.unsplash.com/photo-1521119989659-a83eee488004?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjE4ODIwMzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "exercise-pushup",
+      "description": "A person doing a pushup",
+      "imageUrl": "https://images.unsplash.com/photo-1598971457999-ca4ef48a9a71?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cHVzaHVwJTIwZml0bmVzc3xlbnwwfHx8fDE3NjE5NTQxODl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pushup fitness"
+    },
+    {
+      "id": "exercise-squat",
+      "description": "A person doing a squat",
+      "imageUrl": "https://images.unsplash.com/photo-1686247166526-f785a343ef23?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzcXVhdCUyMGZpdG5lc3N8ZW58MHx8fHwxNzYxOTU0MTg5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "squat fitness"
+    },
+    {
+      "id": "exercise-deadlift",
+      "description": "A person doing a deadlift",
+      "imageUrl": "https://images.unsplash.com/photo-1758875569256-f37c438cac65?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxkZWFkbGlmdCUyMHdlaWdodGxpZnRpbmd8ZW58MHx8fHwxNzYxODU4NDI2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "deadlift weightlifting"
+    },
+    {
+      "id": "exercise-pullup",
+      "description": "A person doing a pullup",
+      "imageUrl": "https://images.unsplash.com/photo-1614091245052-8b2b374b646d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwdWxsdXAlMjBmaXRuZXNzfGVufDB8fHx8MTc2MTk0OTIwM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pullup fitness"
+    },
+    {
+      "id": "exercise-bicep-curl",
+      "description": "A person doing a bicep curl",
+      "imageUrl": "https://images.unsplash.com/photo-1680761827444-9214a9c3129f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxiaWNlcCUyMGN1cmx8ZW58MHx8fHwxNzYxOTQ1NjI3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "bicep curl"
+    },
+    {
+      "id": "exercise-plank",
+      "description": "A person holding a plank position",
+      "imageUrl": "https://images.unsplash.com/photo-1646006409274-9232106fc9d9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwbGFuayUyMGNvcmV8ZW58MHx8fHwxNzYxODkzMTMyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "plank core"
+    },
+    {
+      "id": "exercise-running",
+      "description": "A person running on a treadmill",
+      "imageUrl": "https://images.unsplash.com/photo-1651840403913-37901945493a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxydW5uaW5nJTIwdHJlYWRtaWxsfGVufDB8fHx8MTc2MTg0MjY1NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "running treadmill"
+    }
+  ]
 }
