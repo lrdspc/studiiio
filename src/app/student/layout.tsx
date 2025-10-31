@@ -1,18 +1,7 @@
-import {
-  SidebarProvider,
-  Sidebar,
-  SidebarHeader,
-  SidebarContent,
-  SidebarFooter,
-  SidebarInset,
-} from '@/components/ui/sidebar';
 import { Header } from '@/components/layout/header';
-import { SidebarNav } from '@/components/layout/sidebar-nav';
 import { mockUsers } from '@/lib/mock-data';
 import type { Student } from '@/lib/types';
-import Link from 'next/link';
-import { Dumbbell, Settings } from 'lucide-react';
-import { Button } from '@/components/ui/button';
+import { BottomNav } from '@/components/layout/bottom-nav';
 
 export default function StudentLayout({
   children,
@@ -25,29 +14,18 @@ export default function StudentLayout({
     return <div>Student not found.</div>;
   }
 
+  // The original layout used a Sidebar, which we are replacing with a mobile-first bottom nav.
+  // The Header can be kept for consistency or removed for a more immersive app-like feel.
+  // For now, let's remove the <SidebarProvider> and related components.
+
   return (
-    <SidebarProvider>
-      <Sidebar>
-        <SidebarHeader>
-          <Link href="/student/dashboard" className="flex items-center gap-2 text-lg font-headline font-semibold text-sidebar-foreground">
-            <Dumbbell className="h-6 w-6 text-secondary" />
-            <span className="group-data-[collapsible=icon]:hidden">Fitness Primeiro</span>
-          </Link>
-        </SidebarHeader>
-        <SidebarContent>
-          <SidebarNav role="student" />
-        </SidebarContent>
-        <SidebarFooter>
-           <Button variant="ghost" className="w-full justify-start gap-2 text-sidebar-foreground hover:bg-sidebar-accent hover:text-sidebar-accent-foreground">
-             <Settings className="h-4 w-4"/>
-             <span className="group-data-[collapsible=icon]:hidden">Configurações</span>
-           </Button>
-        </SidebarFooter>
-      </Sidebar>
-      <SidebarInset>
-        <Header user={student} title="Área do Aluno" />
-        <main className="flex-1 p-4 md:p-6">{children}</main>
-      </SidebarInset>
-    </SidebarProvider>
+    <div className="flex flex-col min-h-screen bg-background">
+      {/* The Header is now optional. Let's comment it out to favor the bottom nav. */}
+      {/* <Header user={student} title="Área do Aluno" /> */}
+      <main className="flex-1 p-4 md:p-6 mb-16">
+          {children}
+      </main>
+      <BottomNav role="student" />
+    </div>
   );
 }
