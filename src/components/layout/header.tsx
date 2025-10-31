@@ -12,6 +12,7 @@ import Link from 'next/link';
 import { User, LogOut } from 'lucide-react';
 import type { User as UserType } from '@/lib/types';
 import { SidebarTrigger } from '../ui/sidebar';
+import { ThemeToggle } from '../theme-toggle';
 
 interface HeaderProps {
   user: UserType;
@@ -30,7 +31,8 @@ export function Header({ user, title }: HeaderProps) {
         <SidebarTrigger />
       </div>
       <h1 className="text-xl font-semibold md:text-2xl font-headline hidden sm:block">{title}</h1>
-      <div className="ml-auto flex items-center gap-4">
+      <div className="ml-auto flex items-center gap-2">
+        <ThemeToggle />
         <DropdownMenu>
           <DropdownMenuTrigger asChild>
             <Button variant="ghost" className="relative h-10 w-10 rounded-full">
