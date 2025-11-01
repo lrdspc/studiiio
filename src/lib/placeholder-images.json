@@ -1,70 +1,100 @@
 {
   "placeholderImages": [
     {
-      "id": "hero-image",
-      "description": "A person working out in a modern gym",
-      "imageUrl": "https://images.unsplash.com/photo-1606889464198-fcb18894cf50?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxneW0lMjB3b3Jrb3V0fGVufDB8fHx8MTc2MTg4NTY1NXww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "gym workout"
+      "id": "running-challenge",
+      "description": "A person running outdoors for a challenge",
+      "imageUrl": "https://images.unsplash.com/photo-1758684051101-6e14d3d7915a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cnVubmluZyUyMGNoYWxsZW5nZXxlbnwwfHx8fDE3NjE5NTU1NDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "running challenge"
     },
     {
-      "id": "user-avatar-1",
-      "description": "Avatar for a user",
-      "imageUrl": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjE4ODIwMzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "person portrait"
+      "id": "man-exercising",
+      "description": "A man exercising, representing a workout plan",
+      "imageUrl": "https://images.unsplash.com/photo-1730127329545-b82086248b60?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtYW4lMjBleGVyY2lzaW5nfGVufDB8fHx8MTc2MTkwODU1MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man exercising"
     },
     {
-      "id": "user-avatar-2",
-      "description": "Avatar for another user",
-      "imageUrl": "https://images.unsplash.com/photo-1521119989659-a83eee488004?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjE4ODIwMzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "person portrait"
+      "id": "trainer-avatar",
+      "description": "Avatar for the personal trainer",
+      "imageUrl": "https://images.unsplash.com/photo-1753367034674-d38bf4e4d1fb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx0cmFpbmVyJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzYxOTIzODUwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "trainer portrait"
     },
     {
-      "id": "user-avatar-3",
-      "description": "Avatar for a third user",
-      "imageUrl": "https://images.unsplash.com/photo-1521119989659-a83eee488004?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjE4ODIwMzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "person portrait"
+      "id": "student-avatar-1",
+      "description": "Avatar for the first student",
+      "imageUrl": "https://images.unsplash.com/photo-1529068755536-a5ade0dcb4e8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzdHVkZW50JTIwcG9ydHJhaXR8ZW58MHx8fHwxNzYxODgzNjU5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "student portrait"
     },
     {
-      "id": "exercise-pushup",
-      "description": "A person doing a pushup",
-      "imageUrl": "https://images.unsplash.com/photo-1598971457999-ca4ef48a9a71?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cHVzaHVwJTIwZml0bmVzc3xlbnwwfHx8fDE3NjE5NTQxODl8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "pushup fitness"
+      "id": "student-avatar-2",
+      "description": "Avatar for the second student",
+      "imageUrl": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzdHVkZW50JTIwcG9ydHJhaXR8ZW58MHx8fHwxNzYxODgzNjU5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "student portrait"
     },
     {
-      "id": "exercise-squat",
-      "description": "A person doing a squat",
-      "imageUrl": "https://images.unsplash.com/photo-1686247166526-f785a343ef23?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzcXVhdCUyMGZpdG5lc3N8ZW58MHx8fHwxNzYxOTU0MTg5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "id": "student-avatar-3",
+      "description": "Avatar for the third student",
+      "imageUrl": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzdHVkZW50JTIwcG9ydHJhaXR8ZW58MHx8fHwxNzYxODgzNjU5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "student portrait"
+    },
+    {
+      "id": "exercise-supino",
+      "description": "Bench press exercise",
+      "imageUrl": "https://images.unsplash.com/photo-1652363722833-509b3aac287b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiZW5jaCUyMHByZXNzfGVufDB8fHx8MTc2MTg5NzI4Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "bench press"
+    },
+    {
+      "id": "exercise-agachamento",
+      "description": "Squat exercise",
+      "imageUrl": "https://images.unsplash.com/photo-1637714619771-50f333a6066b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzcXVhdCUyMGZpdG5lc3N8ZW58MHx8fHwxNzYxOTU0MTg5fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "squat fitness"
     },
     {
-      "id": "exercise-deadlift",
-      "description": "A person doing a deadlift",
-      "imageUrl": "https://images.unsplash.com/photo-1758875569256-f37c438cac65?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxkZWFkbGlmdCUyMHdlaWdodGxpZnRpbmd8ZW58MHx8fHwxNzYxODU4NDI2fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "deadlift weightlifting"
-    },
-    {
       "id": "exercise-pullup",
-      "description": "A person doing a pullup",
-      "imageUrl": "https://images.unsplash.com/photo-1614091245052-8b2b374b646d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwdWxsdXAlMjBmaXRuZXNzfGVufDB8fHx8MTc2MTk0OTIwM3ww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "pullup fitness"
+      "description": "Pull-up exercise",
+      "imageUrl": "https://images.unsplash.com/photo-1597452494947-f2986526d1be?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxwdWxsLXVwJTIwZml0bmVzc3xlbnwwfHx8fDE3NjE5NTU1NDl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pull-up fitness"
     },
     {
-      "id": "exercise-bicep-curl",
-      "description": "A person doing a bicep curl",
-      "imageUrl": "https://images.unsplash.com/photo-1680761827444-9214a9c3129f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxiaWNlcCUyMGN1cmx8ZW58MHx8fHwxNzYxOTQ1NjI3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "id": "exercise-desenvolvimento",
+      "description": "Dumbbell press exercise",
+      "imageUrl": "https://images.unsplash.com/photo-1563212128-045f10840546?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxkdW1iYmVsbCUyMHByZXNzfGVufDB8fHx8MTc2MTk1NTU0OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dumbbell press"
+    },
+    {
+      "id": "exercise-bicepcurl",
+      "description": "Bicep curl exercise",
+      "imageUrl": "https://images.unsplash.com/photo-1598267416826-c0d275951803?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxiaWNlcCUyMGN1cmx8ZW58MHx8fHwxNzYxOTQ1NjI3fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "bicep curl"
     },
     {
+      "id": "exercise-tricepspulley",
+      "description": "Triceps pulley exercise",
+      "imageUrl": "https://images.unsplash.com/photo-1733747660804-5a02541ba8dc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx0cmljZXBzJTIwZXh0ZW5zaW9ufGVufDB8fHx8MTc2MTk1NTU0OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "triceps extension"
+    },
+    {
       "id": "exercise-plank",
-      "description": "A person holding a plank position",
-      "imageUrl": "https://images.unsplash.com/photo-1646006409274-9232106fc9d9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwbGFuayUyMGNvcmV8ZW58MHx8fHwxNzYxODkzMTMyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "description": "Plank exercise",
+      "imageUrl": "https://images.unsplash.com/photo-1693854550927-3da1b8f0d484?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxwbGFuayUyMGNvcmV8ZW58MHx8fHwxNzYxODkzMTMyfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "plank core"
     },
     {
       "id": "exercise-running",
-      "description": "A person running on a treadmill",
-      "imageUrl": "https://images.unsplash.com/photo-1651840403913-37901945493a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxydW5uaW5nJTIwdHJlYWRtaWxsfGVufDB8fHx8MTc2MTg0MjY1NXww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "running treadmill"
+      "description": "Treadmill running exercise",
+      "imageUrl": "https://images.unsplash.com/photo-1637712901929-a30440e1bb28?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx0cmVhZG1pbGwlMjBydW5uaW5nfGVufDB8fHx8MTc2MTk1NTU0OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "treadmill running"
+    },
+    {
+      "id": "exercise-deadlift",
+      "description": "Deadlift exercise",
+      "imageUrl": "https://images.unsplash.com/photo-1644940814297-7d7c2526099b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxkZWFkbGlmdCUyMGZpdG5lc3N8ZW58MHx8fHwxNzYxOTU1NTQ5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "deadlift fitness"
+    },
+    {
+      "id": "exercise-pushup",
+      "description": "Push-up exercise",
+      "imageUrl": "https://images.unsplash.com/photo-1623804454517-3a08bedac511?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxwdXNoLXVwJTIwZml0bmVzc3xlbnwwfHx8fDE3NjE5NDczNTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "push-up fitness"
     }
   ]
 }

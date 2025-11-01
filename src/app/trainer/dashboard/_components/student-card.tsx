@@ -19,7 +19,7 @@ export function StudentCard({ student }: StudentCardProps) {
     <Card className="flex flex-col">
       <CardHeader className="flex flex-row items-center gap-4">
         <Avatar className="h-12 w-12">
-          <AvatarImage src={student.avatarUrl} alt={student.name} />
+          {student.avatarUrl && <AvatarImage src={student.avatarUrl} alt={student.name} />}
           <AvatarFallback>{initials}</AvatarFallback>
         </Avatar>
         <div>

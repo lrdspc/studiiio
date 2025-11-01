@@ -5,7 +5,8 @@ import Link from "next/link"
 import Image from "next/image"
 import { Progress } from "@/components/ui/progress"
 import { Progress as CircularProgress } from "@/components/ui/circular-progress";
-
+import { AIWorkoutSuggester } from "./_components/ai-workout-suggester";
+import { PlaceHolderImages } from "@/lib/placeholder-images";
 
 function ActivityCalendar() {
   const today = 19;
@@ -48,6 +49,8 @@ function ActivityCalendar() {
 }
 
 export default function StudentDashboard() {
+  const runningChallengeImage = PlaceHolderImages.find(img => img.id === 'running-challenge');
+
   return (
     <div className="space-y-6 pb-20">
       <div className="flex justify-between items-center">
@@ -64,7 +67,16 @@ export default function StudentDashboard() {
       <Card className="bg-primary/20">
         <CardContent className="p-4">
             <div className="flex items-center gap-4">
-                <Image src="https://picsum.photos/seed/running-challenge/200/200" alt="Running challenge" width={60} height={60} className="rounded-lg" />
+                {runningChallengeImage && 
+                  <Image 
+                    src={runningChallengeImage.imageUrl} 
+                    alt={runningChallengeImage.description} 
+                    width={60} 
+                    height={60} 
+                    className="rounded-lg"
+                    data-ai-hint={runningChallengeImage.imageHint}
+                  />
+                }
                 <div>
                     <p className="font-semibold">Today's Challenge</p>
                     <p className="text-sm text-muted-foreground">Do your plan before 9:00 AM</p>
@@ -78,6 +90,16 @@ export default function StudentDashboard() {
           <Button variant="outline" className="shrink-0 rounded-full">Running</Button>
           <Button variant="outline" className="shrink-0 rounded-full">Cycling</Button>
       </div>
+
+      <Card>
+        <CardHeader>
+            <CardTitle className="flex items-center gap-2"><Bot className="h-5 w-5 text-primary"/>Sugestão com IA</CardTitle>
+            <CardDescription>Não sabe por onde começar? Peça uma sugestão para nossa IA.</CardDescription>
+        </CardHeader>
+        <CardContent>
+            <AIWorkoutSuggester />
+        </CardContent>
+      </Card>
 
 
       <div className="grid grid-cols-2 gap-4">

@@ -24,7 +24,7 @@ export default function ProfilePage() {
       <Card>
         <CardHeader className="text-center items-center pt-8">
             <Avatar className="h-24 w-24 mx-auto mb-2 border-4 border-primary">
-                <AvatarImage src={student.avatarUrl} alt={student.name} />
+                {student.avatarUrl && <AvatarImage src={student.avatarUrl} alt={student.name} />}
                 <AvatarFallback className="text-3xl bg-muted">{initials}</AvatarFallback>
             </Avatar>
             <h1 className="text-2xl font-headline font-bold">{student.name}</h1>

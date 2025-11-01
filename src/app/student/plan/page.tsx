@@ -2,6 +2,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Progress as CircularProgress } from "@/components/ui/circular-progress";
 import { mockExercises, mockUsers, mockWorkouts } from "@/lib/mock-data";
+import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { Student, Workout } from "@/lib/types";
 import { Zap } from "lucide-react";
 import Image from "next/image";
@@ -10,6 +11,8 @@ import Link from "next/link";
 export default function PlanPage() {
     const student = mockUsers.find(u => u.id === 'student-1') as Student
     const currentWorkout = mockWorkouts.find(w => w.id === student.currentWorkoutId) as Workout
+    const manExercisingImage = PlaceHolderImages.find(img => img.id === 'man-exercising');
+
 
     return (
         <div className="space-y-6">
@@ -28,7 +31,15 @@ export default function PlanPage() {
                             </div>
                         </div>
                         <div className="relative w-24 h-24">
-                           <Image src="https://picsum.photos/seed/man-exercising/200/200" alt="Man exercising" layout="fill" className="object-cover rounded-lg" />
+                           {manExercisingImage && 
+                             <Image 
+                                src={manExercisingImage.imageUrl} 
+                                alt={manExercisingImage.description} 
+                                layout="fill" 
+                                className="object-cover rounded-lg" 
+                                data-ai-hint={manExercisingImage.imageHint}
+                             />
+                           }
                            <div className="absolute inset-0 flex items-center justify-center bg-black/30 rounded-lg">
                              <div className="relative">
                                 <CircularProgress value={72} strokeWidth={4} className="w-16 h-16 text-white" />
@@ -54,7 +65,9 @@ export default function PlanPage() {
                         <Card className="bg-secondary/10 overflow-hidden">
                             <CardContent className="p-4 flex items-center gap-4">
                                 <div className="relative w-24 h-24">
-                                     <Image src={exercise?.imageUrl || ''} alt={workout.name} layout="fill" className="object-cover rounded-lg" />
+                                     {exercise?.imageUrl && 
+                                        <Image src={exercise?.imageUrl} alt={workout.name} layout="fill" className="object-cover rounded-lg" />
+                                     }
                                 </div>
                                 <div className="flex-1">
                                     <div className="flex justify-between items-center">

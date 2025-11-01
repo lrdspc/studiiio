@@ -51,7 +51,7 @@ export default function StudentsPage() {
                   <TableCell>
                     <div className="flex items-center gap-4">
                       <Avatar className="hidden h-10 w-10 sm:flex">
-                        <AvatarImage src={student.avatarUrl} alt={student.name} />
+                        {student.avatarUrl && <AvatarImage src={student.avatarUrl} alt={student.name} />}
                         <AvatarFallback>{initials}</AvatarFallback>
                       </Avatar>
                       <div className="grid gap-1">
