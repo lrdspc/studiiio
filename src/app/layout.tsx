@@ -2,6 +2,9 @@ import type { Metadata, Viewport } from 'next';
 import { Toaster } from "@/components/ui/toaster";
 import './globals.css';
 import { ThemeProvider } from '@/components/theme-provider';
+import { AppProvider } from '@/contexts/app-context';
+import { PWAInstaller } from '@/components/pwa-installer';
+import { NotificationManager } from '@/components/notification-manager';
 import { Script } from 'next/script';
 
 const APP_NAME = "Fitness Primeiro";
@@ -44,8 +47,12 @@ export default function RootLayout({
             enableSystem
             disableTransitionOnChange
         >
+          <AppProvider>
             {children}
             <Toaster />
+            <PWAInstaller />
+            <NotificationManager />
+          </AppProvider>
         </ThemeProvider>
          <Script id="service-worker-registration">
           {`

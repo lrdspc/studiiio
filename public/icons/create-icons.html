@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<body>
+<canvas id="c192" width="192" height="192"></canvas>
+<canvas id="c512" width="512" height="512"></canvas>
+<script>
+[192, 512].forEach(size => {
+  const canvas = document.getElementById('c' + size);
+  const ctx = canvas.getContext('2d');
+  ctx.fillStyle = '#90EE90';
+  ctx.fillRect(0, 0, size, size);
+  ctx.fillStyle = '#0F0F0F';
+  ctx.font = 'bold ' + (size/2) + 'px Arial';
+  ctx.textAlign = 'center';
+  ctx.textBaseline = 'middle';
+  ctx.fillText('💪', size/2, size/2);
+});
+</script>
+</body>
+</html>

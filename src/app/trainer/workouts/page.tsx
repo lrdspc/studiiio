@@ -4,6 +4,7 @@ import { mockWorkouts, mockUsers } from "@/lib/mock-data"
 import { PlusCircle, User, Calendar, Dumbbell } from "lucide-react"
 import type { Student } from "@/lib/types"
 import { Badge } from "@/components/ui/badge"
+import Link from "next/link"
 
 export default function WorkoutsPage() {
   const students = mockUsers.filter(u => u.role === 'student') as Student[];
@@ -12,8 +13,10 @@ export default function WorkoutsPage() {
     <div className="space-y-6">
       <div className="flex items-center justify-between">
         <h1 className="text-3xl font-headline font-bold">Fichas de Treino</h1>
-        <Button>
-          <PlusCircle className="mr-2 h-4 w-4" /> Criar Nova Ficha
+        <Button asChild>
+          <Link href="/trainer/workouts/new">
+            <PlusCircle className="mr-2 h-4 w-4" /> Criar Nova Ficha
+          </Link>
         </Button>
       </div>
 
@@ -52,9 +55,11 @@ export default function WorkoutsPage() {
                 <CardDescription>Use nosso construtor para montar um novo treino.</CardDescription>
             </CardHeader>
             <CardContent>
-                <Button size="lg">
+                <Button asChild size="lg">
+                  <Link href="/trainer/workouts/new">
                     <PlusCircle className="mr-2 h-5 w-5" />
                     Iniciar
+                  </Link>
                 </Button>
             </CardContent>
          </Card>

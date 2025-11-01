@@ -1,11 +1,19 @@
-// Um Service Worker básico para funcionalidade PWA
-
-const CACHE_NAME = 'fitness-primeiro-cache-v1';
+const CACHE_NAME = 'fitness-primeiro-v1';
+const RUNTIME_CACHE = 'fitness-primeiro-runtime-v1';
 const urlsToCache = [
   '/',
   '/manifest.json',
   '/favicon.ico',
-  // Adicione aqui outros assets estáticos que você queira cachear
+  '/student/dashboard',
+  '/student/plan',
+  '/student/progress',
+  '/student/history',
+  '/student/profile',
+  '/trainer/dashboard',
+  '/trainer/students',
+  '/trainer/workouts',
+  '/trainer/exercises',
+  '/trainer/analytics',
 ];
 
 self.addEventListener('install', event => {
@@ -20,49 +28,50 @@ self.addEventListener('install', event => {
 });
 
 self.addEventListener('fetch', event => {
+  const { request } = event;
+  const url = new URL(request.url);
+
+  if (request.method !== 'GET') return;
+
   event.respondWith(
-    caches.match(event.request)
-      .then(response => {
-        // Se o recurso estiver no cache, retorna ele
-        if (response) {
+    caches.match(request).then(cachedResponse => {
+      if (cachedResponse) {
+        return cachedResponse;
+      }
+
+      return fetch(request).then(response => {
+        if (!response || response.status !== 200) {
           return response;
         }
 
-        // Caso contrário, busca na rede
-        return fetch(event.request).then(
-          response => {
-            // Se a busca falhar ou a resposta não for válida, não faz nada
-            if(!response || response.status !== 200 || response.type !== 'basic') {
-              return response;
-            }
+        if (url.origin === location.origin) {
+          const responseToCache = response.clone();
+          caches.open(RUNTIME_CACHE).then(cache => {
+            cache.put(request, responseToCache);
+          });
+        }
 
-            // Clona a resposta para poder guardar no cache e retornar ao navegador
-            const responseToCache = response.clone();
-
-            caches.open(CACHE_NAME)
-              .then(cache => {
-                cache.put(event.request, responseToCache);
-              });
-
-            return response;
-          }
-        );
-      })
+        return response;
+      }).catch(() => {
+        if (request.destination === 'document') {
+          return caches.match('/');
+        }
+      });
+    })
   );
 });
 
 self.addEventListener('activate', event => {
-  const cacheWhitelist = [CACHE_NAME];
+  const cacheWhitelist = [CACHE_NAME, RUNTIME_CACHE];
   event.waitUntil(
     caches.keys().then(cacheNames => {
       return Promise.all(
         cacheNames.map(cacheName => {
-          if (cacheWhitelist.indexOf(cacheName) === -1) {
-            // Deleta caches antigos
+          if (!cacheWhitelist.includes(cacheName)) {
             return caches.delete(cacheName);
           }
         })
       );
-    })
+    }).then(() => self.clients.claim())
   );
 });

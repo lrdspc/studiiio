@@ -2,6 +2,7 @@ import { Header } from '@/components/layout/header';
 import { mockUsers } from '@/lib/mock-data';
 import type { Student } from '@/lib/types';
 import { BottomNav } from '@/components/layout/bottom-nav';
+import { OfflineIndicator } from '@/components/offline-indicator';
 import { Bell } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
@@ -40,6 +41,7 @@ export default function StudentLayout({
           {children}
       </main>
       <BottomNav role="student" />
+      <OfflineIndicator />
     </div>
   );
 }

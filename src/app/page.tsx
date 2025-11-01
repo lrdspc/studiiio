@@ -1,3 +1,5 @@
+'use client';
+
 import { Button } from '@/components/ui/button';
 import {
   Card,
@@ -11,9 +13,22 @@ import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import { Dumbbell } from 'lucide-react';
-import Link from 'next/link';
+import { useRouter } from 'next/navigation';
+import { useApp } from '@/contexts/app-context';
+import { mockUsers } from '@/lib/mock-data';
 
 export default function LoginPage() {
+  const router = useRouter();
+  const { setCurrentUser } = useApp();
+
+  const handleQuickAccess = (role: 'student' | 'trainer') => {
+    const user = mockUsers.find(u => u.role === role);
+    if (user) {
+      setCurrentUser(user);
+      router.push(role === 'student' ? '/student/dashboard' : '/trainer/dashboard');
+    }
+  };
+
   return (
     <div className="flex items-center justify-center min-h-screen bg-background p-4">
       <div className="w-full max-w-md">
@@ -66,8 +81,8 @@ export default function LoginPage() {
                     </span>
                   </div>
                 </div>
-                <Button asChild variant="secondary" className="w-full font-bold">
-                  <Link href="/student/dashboard">Acesso Rápido (Aluno)</Link>
+                <Button variant="secondary" className="w-full font-bold" onClick={() => handleQuickAccess('student')}>
+                  Acesso Rápido (Aluno)
                 </Button>
               </CardFooter>
             </Card>
@@ -106,8 +121,8 @@ export default function LoginPage() {
                     </span>
                   </div>
                 </div>
-                 <Button asChild variant="secondary" className="w-full font-bold">
-                  <Link href="/trainer/dashboard">Acesso Rápido (Personal)</Link>
+                 <Button variant="secondary" className="w-full font-bold" onClick={() => handleQuickAccess('trainer')}>
+                  Acesso Rápido (Personal)
                 </Button>
               </CardFooter>
             </Card>

@@ -18,7 +18,8 @@ import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import { mockUsers, mockWorkouts } from "@/lib/mock-data"
 import type { Student } from "@/lib/types"
-import { MoreHorizontal, PlusCircle } from "lucide-react"
+import { MoreHorizontal } from "lucide-react"
+import { AddStudentDialog } from "./_components/add-student-dialog"
 
 export default function StudentsPage() {
   const students = mockUsers.filter((u) => u.role === "student") as Student[]
@@ -27,9 +28,7 @@ export default function StudentsPage() {
     <Card>
       <CardHeader className="flex flex-row items-center justify-between">
         <CardTitle className="font-headline">Gerenciar Alunos</CardTitle>
-        <Button>
-          <PlusCircle className="mr-2 h-4 w-4" /> Adicionar Aluno
-        </Button>
+        <AddStudentDialog />
       </CardHeader>
       <CardContent>
         <Table>

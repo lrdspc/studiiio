@@ -8,6 +8,7 @@ import {
 } from '@/components/ui/sidebar';
 import { Header } from '@/components/layout/header';
 import { SidebarNav } from '@/components/layout/sidebar-nav';
+import { OfflineIndicator } from '@/components/offline-indicator';
 import { mockUsers } from '@/lib/mock-data';
 import type { Trainer } from '@/lib/types';
 import Link from 'next/link';
@@ -48,6 +49,7 @@ export default function TrainerLayout({
       <SidebarInset>
         <Header user={trainer} title="Painel do Personal" />
         <main className="flex-1 p-4 md:p-6">{children}</main>
+        <OfflineIndicator />
       </SidebarInset>
     </SidebarProvider>
   );
