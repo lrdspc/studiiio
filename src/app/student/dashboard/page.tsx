@@ -1,10 +1,9 @@
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 import { Button } from "@/components/ui/button"
-import { ArrowRight, ChevronLeft, ChevronRight, GripVertical, Flame, Target, Trophy, Bot } from "lucide-react"
-import Link from "next/link"
+import { ChevronLeft, ChevronRight, GripVertical, Bot } from "lucide-react"
 import Image from "next/image"
-import { Progress } from "@/components/ui/progress"
-import { Progress as CircularProgress } from "@/components/ui/circular-progress";
+import { Progress as ProgressBar } from "@/components/ui/progress"
+import { CircularProgress } from "@/components/ui/circular-progress";
 import { AIWorkoutSuggester } from "./_components/ai-workout-suggester";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 
@@ -118,7 +117,7 @@ export default function StudentDashboard() {
             </CardHeader>
             <CardContent className="flex flex-col gap-2">
                  <p className="text-xs text-muted-foreground">Keep it up, you can achieve your goals</p>
-                 <Progress value={42} className="h-2" />
+                 <ProgressBar value={42} className="h-2" />
             </CardContent>
         </Card>
       </div>

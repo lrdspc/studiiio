@@ -6,7 +6,7 @@ Este arquivo rastreia as funcionalidades pendentes para completar o front-end do
 
 ### PWA e Funcionalidades Essenciais
 - [x] **Configurar Manifest.json**: Adicionar `manifest.json` e ícones para tornar o app instalável. (FEITO)
-- [ ] **Implementar Service Worker**: Criar `sw.js` para cache e funcionalidade offline básica.
+- [x] **Implementar Service Worker**: Criar `sw.js` para cache e funcionalidade offline básica. (FEITO)
 
 ### Funcionalidades do Aluno
 - [x] **Integrar Sugeridor de IA**: Adicionar o componente `AIWorkoutSuggester` no dashboard do aluno. (FEITO)

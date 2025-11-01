@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from 'next';
 import { Toaster } from "@/components/ui/toaster";
 import './globals.css';
 import { ThemeProvider } from '@/components/theme-provider';
+import { Script } from 'next/script';
 
 const APP_NAME = "Fitness Primeiro";
 const APP_DESCRIPTION = "Seu parceiro de treino definitivo. Gestão de treinos para personal trainers e alunos.";
@@ -46,6 +47,19 @@ export default function RootLayout({
             {children}
             <Toaster />
         </ThemeProvider>
+         <Script id="service-worker-registration">
+          {`
+            if ('serviceWorker' in navigator) {
+              window.addEventListener('load', () => {
+                navigator.serviceWorker.register('/sw.js').then(registration => {
+                  console.log('SW registered: ', registration);
+                }).catch(registrationError => {
+                  console.log('SW registration failed: ', registrationError);
+                });
+              });
+            }
+          `}
+        </Script>
       </body>
     </html>
   );

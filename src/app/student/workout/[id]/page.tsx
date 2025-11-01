@@ -1,10 +1,8 @@
 import { mockWorkouts, mockExercises } from "@/lib/mock-data"
 import { notFound } from "next/navigation"
-import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card"
 import { Button } from "@/components/ui/button"
 import Image from "next/image"
-import { Check, Repeat, Weight, ArrowLeft, MoreVertical, Play, Pause, Square } from "lucide-react"
-import { Separator } from "@/components/ui/separator"
+import { Check, Repeat, Weight, Square, Dumbbell } from "lucide-react"
 import Link from "next/link"
 
 export default function WorkoutPlayerPage({ params }: { params: { id: string } }) {
@@ -36,7 +34,7 @@ export default function WorkoutPlayerPage({ params }: { params: { id: string } }
       </div>
 
       <div className="relative aspect-square mt-16 -mx-4">
-        <Image src={exerciseInfo.imageUrl!} alt={exerciseInfo.name} fill className="object-cover" />
+        {exerciseInfo.imageUrl && <Image src={exerciseInfo.imageUrl} alt={exerciseInfo.name} fill className="object-cover" />}
         <div className="absolute inset-0 bg-gradient-to-t from-background via-background/50 to-transparent" />
       </div>
 
