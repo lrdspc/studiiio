@@ -3,7 +3,7 @@ import { notFound } from "next/navigation"
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card"
 import { Button } from "@/components/ui/button"
 import Image from "next/image"
-import { Check, Repeat, Weight, ArrowLeft, MoreVertical, Play, Pause } from "lucide-react"
+import { Check, Repeat, Weight, ArrowLeft, MoreVertical, Play, Pause, Square } from "lucide-react"
 import { Separator } from "@/components/ui/separator"
 import Link from "next/link"
 
@@ -22,68 +22,47 @@ export default function WorkoutPlayerPage({ params }: { params: { id: string } }
   }
 
   return (
-    <div className="pb-20">
+    <div className="pb-20 bg-background min-h-screen">
       <div className="fixed top-0 left-0 right-0 bg-background/80 backdrop-blur-sm z-10 p-4 flex items-center justify-between">
-        <Button asChild variant="ghost" size="icon">
-          <Link href="/student/dashboard">
-            <ArrowLeft />
-          </Link>
-        </Button>
-        <h1 className="font-semibold">{exerciseInfo.name}</h1>
-        <Button variant="ghost" size="icon">
-          <MoreVertical />
-        </Button>
+        <h1 className="font-semibold text-lg">Your Workout</h1>
+        <div className="flex items-center gap-2">
+            <p className="text-sm font-semibold">328 <span className="text-muted-foreground">Kcal Burned</span></p>
+            <Button asChild variant="ghost" size="icon">
+                <Link href="/student/plan">
+                    <Square />
+                </Link>
+            </Button>
+        </div>
       </div>
 
-      <div className="relative aspect-video mt-16 -mx-4">
+      <div className="relative aspect-square mt-16 -mx-4">
         <Image src={exerciseInfo.imageUrl!} alt={exerciseInfo.name} fill className="object-cover" />
         <div className="absolute inset-0 bg-gradient-to-t from-background via-background/50 to-transparent" />
       </div>
 
-      <Card className="-mt-12 rounded-t-3xl border-0">
-        <CardHeader className="text-center">
-            <div className="flex justify-center items-center gap-4 text-sm text-muted-foreground">
-                <p>Elapsed: 04:30</p>
-                <Separator orientation="vertical" className="h-4" />
-                <p>Kcal: 320</p>
-                <Separator orientation="vertical" className="h-4" />
-                <p>Set: 2/5</p>
-            </div>
-            <div className="text-7xl font-bold font-mono tracking-tighter">01:30</div>
-        </CardHeader>
-        <CardContent className="flex justify-center items-center gap-4">
-            <Button variant="outline" size="icon" className="w-16 h-16 rounded-full">
-                <Pause className="h-8 w-8"/>
-            </Button>
-            <Button size="icon" className="w-20 h-20 rounded-full shadow-lg shadow-primary/50">
-                <Play className="h-10 w-10 ml-1"/>
-            </Button>
-            <Button variant="outline" size="icon" className="w-16 h-16 rounded-full">
-                <Check className="h-8 w-8"/>
-            </Button>
-        </CardContent>
-      </Card>
-        
-      <div className="p-4 space-y-4">
-        <h2 className="font-semibold text-lg">Suas Séries</h2>
-         {currentExerciseData.sets.map((set, index) => (
-             <div key={index} className="flex items-center justify-between p-3 rounded-lg bg-card border">
-                <div className="flex items-center gap-4">
-                    <span className="font-bold text-lg text-primary">{index + 1}</span>
-                    <div className="flex items-center gap-2 text-muted-foreground">
-                        <Repeat className="h-4 w-4" />
-                        <span>{set.reps} reps</span>
-                    </div>
-                    <div className="flex items-center gap-2 text-muted-foreground">
-                        <Weight className="h-4 w-4" />
-                        <span>{set.weight} kg</span>
-                    </div>
+      <div className="p-4 space-y-6 -mt-24 relative z-10">
+        <div className="bg-card/80 backdrop-blur-sm p-6 rounded-3xl text-center space-y-4">
+            <div className="flex justify-around items-baseline">
+                <div>
+                    <p className="text-sm text-muted-foreground">Elapsed</p>
+                    <p className="text-xl font-semibold">04:30</p>
                 </div>
-                <Button size="icon" variant={set.completed ? "secondary" : "outline"} className="rounded-full">
-                    <Check className="h-5 w-5" />
-                </Button>
+                <div>
+                    <p className="text-7xl font-bold font-mono tracking-tighter">01:30</p>
+                </div>
+                <div>
+                    <p className="text-sm text-muted-foreground">Set</p>
+                    <p className="text-xl font-semibold">2/5</p>
+                </div>
             </div>
-        ))}
+            
+            <div className="flex justify-center items-center gap-4">
+                <Button variant="outline" className="rounded-full w-14 h-14 p-0"><Repeat className="h-6 w-6" /></Button>
+                <Button className="rounded-full w-14 h-14 p-0"><Dumbbell className="h-6 w-6" /></Button>
+                <Button variant="outline" className="rounded-full w-14 h-14 p-0"><Weight className="h-6 w-6" /></Button>
+                <Button variant="outline" className="rounded-full w-14 h-14 p-0"><Check className="h-6 w-6" /></Button>
+            </div>
+        </div>
       </div>
     </div>
   )
